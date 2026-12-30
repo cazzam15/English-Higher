@@ -1,11 +1,11 @@
 // Relative paths so the app works at cazzam15.github.io/English/
-const CACHE_NAME = 'higher-english-v2';
+const CACHE_NAME = 'higher-english-v3';
 const ASSETS = [
   './',
   './index.html',
-  './assets/styles.css?v=2',
-  './assets/data.js?v=2',
-  './assets/app.js?v=2',
+  './assets/styles.css?v=3',
+  './assets/data.js?v=3',
+  './assets/app.js?v=3',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
